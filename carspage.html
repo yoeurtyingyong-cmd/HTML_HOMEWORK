@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f5f5f5;
+        }
+
+        .card {
+            border: none;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-title {
+            color: #040404;
+            font-weight: bold;
+        }
+
+        .btn-custom {
+            background: #060606;
+            color: white;
+            border: none;
+        }
+
+        .btn-custom:hover {
+            background: #050505;
+        }
+
+        h1 {
+            letter-spacing: 1px;
+        }
+
+        p {
+            max-width: 600px;
+            margin: auto;
+        }
+        @media (max-width: 768px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    h5 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+}
+    </style>
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-light bg-light px-4">
+    <a class="navbar-brand fw-bold" href="#">82Auto</a>
+
+    <!-- Mobile button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navMenu">
+        <div class="ms-auto">
+            <a href="index.html" class="me-3 text-dark">Home</a>
+            <a href="carspage.html" class="me-3 text-dark">Cars</a>
+            <a href="aboutus.html" class="me-3 text-dark">About</a>
+            <a href="#" class="btn btn-dark btn-sm">Contact</a>
+        </div>
+    </div>
+</nav>
+    <div class="container my-5 text-center">
+
+        <!-- Title -->
+        <h1 class="fw-bold">Our Cars Collection</h1>
+
+        <!-- Subtitle -->
+        <h5 class="text-muted mt-2">Find Your Dream Car Today</h5>
+
+        <!-- Description -->
+        <p class="mt-3 text-secondary">
+            Explore our wide range of premium vehicles including SUVs, trucks, and sports cars.
+            We offer the best quality cars with modern design and powerful performance.
+        </p>
+
+    </div>
+
+    <div class="container mt-5">
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Touareg</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">DeVille</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">F250</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Corvette</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">MKX</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Accord</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Suburban 2500</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPS2Q2yHjKfD9ynhy43r-OPHjmub4HE60ayqNWRZkjEg&s=10"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LR2</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <button class="btn btn-custom">More Details</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+<div class="container my-5 text-center">
+  <h2 class="fw-bold">Why Choose 82Auto?</h2>
+  <p class="text-muted mb-4">We provide the best cars with top quality service.</p>
+
+  <div class="row">
+    <div class="col-md-4">
+      <h5>🚗 Wide Selection</h5>
+      <p>Choose from a variety of SUVs, trucks, and sports cars.</p>
+    </div>
+
+    <div class="col-md-4">
+      <h5>💰 Best Price</h5>
+      <p>Affordable pricing with great deals and discounts.</p>
+    </div>
+
+    <div class="col-md-4">
+      <h5>⭐ Trusted Service</h5>
+      <p>We ensure customer satisfaction and quality vehicles.</p>
+    </div>
+  </div>
+</div>
+<div class="bg-dark text-white text-center py-5">
+  <h2>Ready to Find Your Dream Car?</h2>
+  <p class="mb-3">Browse our collection and choose your perfect ride today.</p>
+  <button class="btn btn-primary">Explore More</button>
+</div>
+<footer class="bg-light text-center text-lg-start mt-5">
+  <div class="container p-4">
+
+    <h5 class="fw-bold align-content-start">82Auto</h5>
+    <p class="text-muted ">
+      Your trusted car marketplace. جودة عالية وأداء قوي.
+    </p>
+
+    <div class="mt-3">
+      <a href="#" class="me-3 text-dark">Home</a>
+      <a href="#" class="me-3 text-dark">Cars</a>
+      <a href="#" class="me-3 text-dark">About</a>
+      <a href="#" class="text-dark">Contact</a>
+    </div>
+
+  </div>
+
+  <div class="text-center p-3 bg-dark text-white">
+    © 2026 82Auto. All rights reserved.
+  </div>
+</footer>
+
+</body>
+
+</html>
